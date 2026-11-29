@@ -1,6 +1,6 @@
 cask "open-dictate" do
-  version "0.9.3"
-  sha256 "36fd9d16f7c5c29d3e0d2ed8a8f9ae16cb800a972ba85d8e4ffe425f71d051a2"
+  version "0.10.0"
+  sha256 "bdb2bd25aa211a9d9e9aeb5693d1689dc0c77a624ee3b11288489552e1ad1804"
 
   url "https://github.com/lebedev-nikita/open-dictate/releases/download/macos-v#{version}/OpenDictate-macOS-#{version}-universal.dmg"
   name "OpenDictate"
