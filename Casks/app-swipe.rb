@@ -1,6 +1,6 @@
 cask "app-swipe" do
-  version "0.5.1"
-  sha256 "cccf98aa1b8ecf4375e8372d8a0f000f65fb600c5895137034ae737e27ccf585"
+  version "0.5.2"
+  sha256 "f2b46ad85d8a4541b9afe5be5b7104c3cd3b76604e968fe660903c123368ae78"
 
   url "https://github.com/lebedev-nikita/AppSwipe/releases/download/v#{version}/AppSwipe-#{version}.zip"
   name "AppSwipe"
