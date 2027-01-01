@@ -5,13 +5,13 @@ class Boxdb < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/lebedev-nikita/boxdb/releases/download/v0.10.0/boxdb-0.10.0-aarch64-apple-darwin.tar.gz"
-      sha256 "583096f5eb0b0dc2cf64b09e806ffecb5a0fe002960b26caf5e75de70348ab74"
+      url "https://github.com/lebedev-nikita/boxdb/releases/download/v0.11.0/boxdb-0.11.0-aarch64-apple-darwin.tar.gz"
+      sha256 "7c407a704fc152720293730e078b6ec4610434857ad73fd3c848d8d377d0d0fc"
     end
 
     on_intel do
-      url "https://github.com/lebedev-nikita/boxdb/releases/download/v0.10.0/boxdb-0.10.0.crate"
-      sha256 "5e87b887457dbb02fdbca3bef5ef235cf6465444105a22af7a4745e9cba6556c"
+      url "https://github.com/lebedev-nikita/boxdb/releases/download/v0.11.0/boxdb-0.11.0.crate"
+      sha256 "680b824a227cfceebb8f997d8c3f8076b8068e8905efe090ba6b2f34db53414d"
 
       depends_on "cmake" => :build
       depends_on "rust" => :build
@@ -20,13 +20,13 @@ class Boxdb < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/lebedev-nikita/boxdb/releases/download/v0.10.0/boxdb-0.10.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "4f889e0e984928311d4aea54a1437e28717076b015391d1846f8d2ae1eea6be1"
+      url "https://github.com/lebedev-nikita/boxdb/releases/download/v0.11.0/boxdb-0.11.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "934d1e3fb28d38fadc15317da1dde04cbc3da6f565442acfc3be3e8e4b8385b9"
     end
 
     on_arm do
-      url "https://github.com/lebedev-nikita/boxdb/releases/download/v0.10.0/boxdb-0.10.0.crate"
-      sha256 "5e87b887457dbb02fdbca3bef5ef235cf6465444105a22af7a4745e9cba6556c"
+      url "https://github.com/lebedev-nikita/boxdb/releases/download/v0.11.0/boxdb-0.11.0.crate"
+      sha256 "680b824a227cfceebb8f997d8c3f8076b8068e8905efe090ba6b2f34db53414d"
 
       depends_on "cmake" => :build
       depends_on "rust" => :build
